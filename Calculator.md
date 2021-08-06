@@ -2,7 +2,9 @@ Welcome to the Calculator wiki!
 
 ## Resources
 
+See Release 1 of code:
 
+https://github.com/Atlas253/Calculator/blob/main/Release%201
 
 ## Team Members
 * Nisha - lead developer - Specsale
