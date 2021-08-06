@@ -3,8 +3,13 @@ Welcome to the Calculator wiki!
 ## Resources
 
 
-## Team Members
 
+## Team Members
+* Nisha - lead developer - Specsale
+* Matt - Project Manager
+* Ben - Quality Control
+* Kerrie - UAT 
+* Neale - Compliance check and sign-off
 
 ## Citations
 
