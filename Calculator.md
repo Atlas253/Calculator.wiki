@@ -22,7 +22,9 @@ There are three clients contracted to supply Turf Calculator tools to, see compa
 
 **Atlas Turf**
 
-[https://atlasturf.com.au/](Atlas Turf Supplies) is a family owned business operating two farms in Sydney and one on the Central Coast. With over 30 years experience in the turf industry, Atlas Turf is specialists in growing varieties of buffalo turf including Australia’s no. 1 lawn choice Sir Walter Buffalo. We supply turf for both the commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
+Atlas Turf Supplies is a family owned business operating two farms in Sydney and one on the Central Coast. With over 30 years experience in the turf industry, Atlas Turf is specialists in growing varieties of buffalo turf including Australia’s no. 1 lawn choice Sir Walter Buffalo. We supply turf for both the commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
+
+https://atlasturf.com.au/
 
 **Grech's Turf**
 
