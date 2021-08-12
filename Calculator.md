@@ -22,14 +22,14 @@ There are three clients contracted to supply Turf Calculator tools to, see compa
 
 **Atlas Turf**
 
-Atlas Turf is a family owned business operating two farms in Sydney and one on the Central Coast. With over 30 years experience in the turf industry, Atlas Turf is specialists in growing varieties of buffalo turf including Australia’s no. 1 lawn choice Sir Walter Buffalo. We supply turf for both the commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
+[https://atlasturf.com.au/](Atlas Turf Supplies) is a family owned business operating two farms in Sydney and one on the Central Coast. With over 30 years experience in the turf industry, Atlas Turf is specialists in growing varieties of buffalo turf including Australia’s no. 1 lawn choice Sir Walter Buffalo. We supply turf for both the commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
 
 **Grech's Turf**
 
-Grech's Turf was established in 1991 and has grown into one of Sydney’s largest suppliers of turf. We are a family-run business with over 30 years experience in the industry, and we produce premium buffalo blades for both the commercial and residential markets.
+[https://grechsturf.com.au/](Grech's Turf) was established in 1991 and has grown into one of Sydney’s largest suppliers of turf. We are a family-run business with over 30 years experience in the industry, and we produce premium buffalo blades for both the commercial and residential markets.
 
 **Buy Turf Online**
 
-Buy Turf Online is an online turf supplies company that makes it easy to purchase premium quality turf at the best rates. We have over 30 years experience in the industry and are specialists in growing varieties of buffalo grass including Australia’s number one lawn choice, Sir Walter Buffalo. With us you can buy turf for both commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
+[https://buyturfonline.com.au/](Buy Turf Online) is an online turf supplies company that makes it easy to purchase premium quality turf at the best rates. We have over 30 years experience in the industry and are specialists in growing varieties of buffalo grass including Australia’s number one lawn choice, Sir Walter Buffalo. With us you can buy turf for both commercial and residential markets across Sydney, South Coast, Central Coast and Hunter Valley regions.
 
 
